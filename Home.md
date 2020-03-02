@@ -23,7 +23,7 @@ As an example we have used the Jamestown 1886 from oldweather3 the logbook data 
 * positions.qc.out.revised - ascii fixed field format of ship locations at noon.
 * obs.qc.out.revised       - ascii fixed file field format of hourly ship observations (temp,pressure)
 
-**Conversion Script (to_imma.py) 
+**Conversion Script (to_imma.py)** 
 * apply conversions if necessary using lmrlib.py (time/barometric/temperature/wind)
 * add position only obs (filling in gaps)
 * convert dates to UTC (extra caution at dateline boundary oldweather3 data assumes that the 
