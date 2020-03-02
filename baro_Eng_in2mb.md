@@ -2,3 +2,5 @@ The **bar_Eng_in2mb** function performs the barometric conversion for a single v
 
 * **input(barometric pressure in English inches of Mercury)**
 * **output(barometric pressure in millibars)**
+
+***
