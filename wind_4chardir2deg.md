@@ -1,4 +1,4 @@
-The **wind_4chardir2deg** function performs the wind direction conversion for a single variable from the 4-character 32-point wind direction abbreviation c32 into degrees from 0 North. The 4-character 32-point wind direction abbreviation, is converted into both numeric code (from a range of 1-32, with 1 being the minimum value and 32 being the maximum value for the code) and units of degrees for wind direction.
+The **wind_4chardir2deg** function performs the wind direction conversion for a single variable from the 4-character 32-point wind direction abbreviation c32 into degrees from 0 North. The 4-character 32-point wind direction abbreviation, is converted into both numeric code (from a range of 1-32, with 1 being the minimum value and 32 being the maximum value for the code) and units of degrees for wind direction. Where imiss is the value to return if no match is found.
 
 * **input(Wind Direction given in C32 abbreviation (c32,dc,imiss)**
 * **output(Wind Direction in degrees clockwise 0 North or imiss )**
