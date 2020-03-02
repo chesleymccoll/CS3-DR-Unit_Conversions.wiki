@@ -28,6 +28,7 @@ As an example we have used the Jamestown 1886 from oldweather3 the logbook data 
 * add position only obs (filling in gaps)
 * convert dates to UTC (extra caution at dateline boundary oldweather3 data assumes that the 
                                    ships logs reflect correct hemisphere)
+
 **Converted Observations**
 * imma.jamestown 
 
