@@ -1,4 +1,6 @@
-This function performs the time conversion from local standard hour and “Julian Day” to the time unit of UTC (coordinated universal time).
+The **time_local_hour_julianday2UTC** function performs the time conversion from local standard hour and “Julian Day” to the time unit of UTC (coordinated universal time).
 
 * **input(local standard hour in hundredths, Julian Day, east longitude in hundredths of degrees)**
 * **output(universal time hour, universal time day)**
+
+***
