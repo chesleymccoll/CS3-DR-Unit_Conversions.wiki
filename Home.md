@@ -10,8 +10,7 @@ Install the package
 
 git clone git://github.com/C3S-Data-Rescue-Lot1-WP3/CS3-DR-Unit_Conversions
 
-In this wiki you will find one page for each function (see panel on the right). You can also download all the documentation as a pdf. There is also a example use of the library.
-
+In this wiki you will find one page for each function (see panel on the right). 
 
 ## Typical workflow
 
